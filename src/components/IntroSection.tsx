@@ -12,7 +12,7 @@ const IntroSection = () => {
       </p>
       <div className="flex flex-wrap justify-center gap-6 mt-10 animate-slide-up stagger-2">
         <div className="text-center">
-          <span className="text-3xl md:text-4xl font-bold text-[hsl(var(--honey-gold))]">180+</span>
+          <span className="text-3xl md:text-4xl font-bold text-[hsl(var(--honey-gold))]">60+</span>
           <p className="text-sm text-muted-foreground mt-1">Stores Nationwide</p>
         </div>
         <div className="w-px bg-border" />

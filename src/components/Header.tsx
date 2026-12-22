@@ -3,7 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import { Menu, Phone, X } from "lucide-react";
 import logo from "@/assets/Honeyman-logo.webp";
 
-const SUPPORT_TEL = "+91 9289947025";
+const SUPPORT_TEL = "+91 9871153025";
 const SUPPORT_DISPLAY = "+91 96503 05025";
 
 declare function gtag(...args: unknown[]): void;
@@ -46,7 +46,7 @@ const Header = () => {
       <div className="hidden lg:flex bg-white text-gray-500 text-[11px] py-2 border-b border-amber-100">
         <div className="container mx-auto px-6 flex justify-between items-center gap-4">
           <span className="font-medium">
-            India&apos;s leading premium honey brand — now 180+ stores strong
+            India&apos;s leading premium honey brand — now 60+ stores strong
             nationwide.
           </span>
           <div className="flex items-center flex-wrap justify-end gap-x-6 gap-y-1 shrink-0">
